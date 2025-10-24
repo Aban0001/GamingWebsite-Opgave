@@ -1,0 +1,40 @@
+@media (min-width: 799px) {
+  /* ///General styles for website/// */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  /*///Grids for index.html///*/
+  .grid1_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* to kolonner */
+    gap: 20px; /* mellemrum mellem tekst og billede */
+    margin: 10px 0; /* luft mellem sektionerne */
+    align-items: center; /* centrer tekst og billeder lodret */
+    order: -1; /* tekst først på mindre skærme */
+  }
+  .grid2_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* to kolonner */
+    gap: 20px; /* mellemrum mellem tekst og billede */
+    margin: 10px 0; /* luft mellem sektionerne */
+    align-items: center; /* centrer tekst og billeder lodret */
+  }
+
+  /*///Grids for Fællesskabe.html///*/
+  .grid3_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* tre kolonner */
+    gap: 20px; /* mellemrum mellem tekst og billede */
+    margin: 10px 0; /* luft mellem sektionerne */
+  }
+
+  .grid4_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* to kolonner */
+    gap: 20px; /* mellemrum mellem tekst og billede */
+    margin: 10px 0; /* luft mellem sektionerne */
+    align-items: center; /* centrer tekst og billeder lodret */
+  }
+}

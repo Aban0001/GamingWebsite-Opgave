@@ -1,0 +1,177 @@
+@font-face {
+  font-family: "Oxanium";
+  src: url("Font-Style/static/Oxanium-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background: linear-gradient(-90deg, #011732, #5600b3, #011732);
+  font-family: "Oxanium";
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+
+section {
+  border: 3px;
+  border-radius: 8px;
+  padding: 1em;
+  margin: 0.5em;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  color: #ff9502;
+  font-weight: bold;
+  text-shadow: 0 0 5px #b70c13, 0 0 10px #b70c13, 0 0 20px #ff9502, 0 0 40px #ff9502; /* Flere TekstShadows ("gradients") giver neonlys vibes til teksterne*/
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 45px;
+}
+
+h3 {
+  font-size: 25px;
+}
+
+p {
+  color: #0099e5;
+  text-shadow: 0 0 4px #000000, 0 0 8px #000000, 0 0 12px #b70c13; /* Shadow for teksten*/
+}
+
+a {
+  text-decoration: none;
+}
+
+.knap {
+  background-color: #ff9502;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  padding: 0.6em 1.2em;
+  margin: 1em auto;
+  text-align: center;
+  display: block;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.knap:hover {
+  background-color: #0099e5;
+  border-color: #b70c13;
+  box-shadow: 0 0 15px #dc015c, 0 0 40px #ff9502;
+  transform: scale(1.05);
+}
+
+/* !!CTA to center fix!!  */
+ul {
+  color: #0099e5;
+  text-shadow: 0 0 12px #b70c13; /* Shadow for teksten*/
+  gap: 30px;
+}
+
+.cta-row {
+  display: flex;
+  justify-content: center;
+}
+/* !!CTA center fix slutning!! */
+
+.button {
+  background-color: #dc015c;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  color: #ff9502;
+  padding: 0.6em 1.2em;
+  margin: 1em auto;
+  min-width: 100px;
+  max-width: 300px;
+  text-align: center;
+  display: block;
+  cursor: pointer;
+  text-shadow: 0 0 4px #000000, 0 0 8px #000000, 0 0 12px #b70c13; /* Shadow for teksten i boksen*/
+  transition: all 0.3s ease; /* Flydende animation*/
+}
+
+.button:hover {
+  background-color: #0099e5;
+  border-color: #b70c13;
+  box-shadow: 0 0 15px #dc015c, 0 0 40px #ff9502;
+  transform: scale(1.05);
+}
+
+/* Navngiv Keyframe så det matcher med navnet i 'animation' */
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 10px #b70c13;
+  }
+  100% {
+    box-shadow: 0 0 25px #ff9502, 0 0 60px #b70c13;
+  }
+}
+.button:hover {
+  animation: pulseGlow 0.8s infinite alternate; /* Aktiver Keyframe når navnet matcher */
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+.button {
+  animation: floatText 3s ease-in-out infinite;
+}
+
+/* Navngiv Keyframe så det matcher med navnet i 'animation' */
+@keyframes glowPulse {
+  0% {
+    text-shadow: 0 0 8px #b70c13;
+  }
+  100% {
+    text-shadow: 0 0 20px #ff9502;
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #ff9502;
+  font-family: "Oxanium", sans-serif;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  margin: 0 12px;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  filter: drop-shadow(0 0 10px #ff9502);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icons a:hover img {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 20px #dc015c);
+}
